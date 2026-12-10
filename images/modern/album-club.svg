@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14080c"/>
+      <stop offset="0.55" stop-color="#090607"/>
+      <stop offset="1" stop-color="#1e0910"/>
+    </linearGradient>
+    <radialGradient id="wineGlow" cx="0.72" cy="0.28" r="0.65">
+      <stop offset="0" stop-color="#c42b47" stop-opacity="0.75"/>
+      <stop offset="0.5" stop-color="#721426" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#080607" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="softGlow" cx="0.2" cy="0.85" r="0.55">
+      <stop offset="0" stop-color="#f5f0ea" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#080607" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f5f0ea" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#grid)"/>
+  <rect width="800" height="500" fill="url(#wineGlow)"/>
+  <rect width="800" height="500" fill="url(#softGlow)"/>
+  <!-- Editorial Camera Aperture & Viewfinder Frame -->
+  <g transform="translate(510,235)" opacity="0.92">
+    <circle r="148" fill="none" stroke="#f5f0ea" stroke-opacity="0.16" stroke-width="1.5"/>
+    <circle r="118" fill="none" stroke="#c42b47" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 8"/>
+    <circle r="86" fill="#0d0709" fill-opacity="0.8" stroke="#f5f0ea" stroke-opacity="0.35" stroke-width="1.5"/>
+    <circle r="44" fill="none" stroke="#eab2bc" stroke-width="2"/>
+    <circle r="14" fill="#c42b47"/>
+    <path d="M-190 0 H-130 M130 0 H190 M0 -180 V-130 M0 130 V180" stroke="#f5f0ea" stroke-opacity="0.35" stroke-width="1.5"/>
+  </g>
+  <!-- Minimal Viewfinder Brackets -->
+  <g stroke="#f5f0ea" stroke-opacity="0.45" stroke-width="2" fill="none">
+    <path d="M48 76 V48 H76"/>
+    <path d="M724 48 H752 V76"/>
+    <path d="M48 424 V452 H76"/>
+    <path d="M724 452 H752 V424"/>
+  </g>
+  <!-- Editorial Typography -->
+  <text x="64" y="132" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="4" fill="#eab2bc">COLLECTION · 01</text>
+  <text x="64" y="210" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#f5f0ea">CLUB</text>
+  <text x="64" y="262" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#c42b47">EVENTS</text>
+  <line x1="64" y1="292" x2="210" y2="292" stroke="#f5f0ea" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="64" y="324" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2" fill="#d4c7c2">UIU APP FORUM · PHOTO CLUB</text>
+  <rect x="64" y="356" width="144" height="32" rx="16" fill="#8c1d33" fill-opacity="0.35" stroke="#c42b47"/>
+  <text x="136" y="376" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#f5f0ea">35MM ARCHIVE</text>
+</svg>

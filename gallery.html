@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography &amp; Event Gallery — Pranto Pream</title>
+    <meta name="description" content="Event photography albums, concerts, club programs, project shows, and behind-the-scenes frames by Pranto Pream.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261210">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="codeCanvas" aria-hidden="true"></canvas>
+    <div class="ambient-layer" aria-hidden="true">
+        <div class="ambient-orb ambient-orb--one"></div>
+        <div class="ambient-orb ambient-orb--two"></div>
+    </div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Experience &amp; Skills</a></li>
+                <li><a href="projects.html">GitHub Projects</a></li>
+                <li><a href="gallery.html" class="active">Photography</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" class="nav-pill" data-open-profile>
+                    <span class="status-dot"></span>
+                    Profile Brief
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / <span>Photography</span></div>
+                <h1>Event <span class="highlight">Photography &amp; Albums</span></h1>
+                <p>100+ events covered as Co-Head of Photography at UIU APP Forum and Executive at UIU Photography Club. Filter by category or tap any album or snapshot for a dedicated interactive popup.</p>
+            </div>
+        </header>
+
+        <section class="section" style="padding-top:48px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Curated Collections</span>
+                        <h2 class="section-title">Event <span class="highlight">Albums</span></h2>
+                    </div>
+                    <div class="filter-pills" id="albumFilters"></div>
+                </div>
+                <div class="albums-grid" id="albumsGrid"></div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:24px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Snapshot Gallery</span>
+                        <h2 class="section-title">Me, My Team &amp; <span class="highlight">Moments</span></h2>
+                        <p class="section-subtitle">Click any photograph to inspect it in full resolution with story context and next/previous controls.</p>
+                    </div>
+                </div>
+                <div class="photo-grid" id="photoGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">© 2026 Pranto Pream · Red Wine, Black &amp; Off-White Edition</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Experience &amp; Skills</a>
+                <a href="projects.html">GitHub Projects</a>
+                <a href="gallery.html">Photography</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div>
+                    <span class="modal-badge" id="modalBadge">Gallery</span>
+                    <h2 class="modal-title" id="modalTitle">Gallery</h2>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close popup">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-foot" id="modalFoot"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js?v=20261210"></script>
+    <script src="js/app.js?v=20261210"></script>
+</body>
+</html>

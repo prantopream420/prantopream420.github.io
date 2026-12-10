@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience &amp; Skills — Pranto Pream</title>
+    <meta name="description" content="Professional experience, IT &amp; technical support background, QA testing foundations, Linux &amp; Android skills, and leadership roles of Pranto Pream.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261210">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="codeCanvas" aria-hidden="true"></canvas>
+    <div class="ambient-layer" aria-hidden="true">
+        <div class="ambient-orb ambient-orb--one"></div>
+        <div class="ambient-orb ambient-orb--two"></div>
+    </div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">Experience &amp; Skills</a></li>
+                <li><a href="projects.html">GitHub Projects</a></li>
+                <li><a href="gallery.html">Photography</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" class="nav-pill" data-open-profile>
+                    <span class="status-dot"></span>
+                    Profile Brief
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / <span>Experience &amp; Skills</span></div>
+                <h1>Experience &amp; <span class="highlight">Core Capabilities</span></h1>
+                <p>5+ years of frontline IT troubleshooting, customer consultation, QA testing discipline, Linux/Android engineering, and photography leadership. Click any role or skill card to open its full breakdown popup.</p>
+            </div>
+        </header>
+
+        <section class="section" style="padding-bottom:40px;">
+            <div class="container">
+                <div class="glass-card github-gateway clickable-card" data-open-profile data-reveal>
+                    <div>
+                        <span class="section-badge" style="margin-bottom:8px;">Professional Profile</span>
+                        <h2 style="font-size:1.55rem;">IT Support · Technical Support · Junior QA &amp; Systems</h2>
+                        <p style="color:var(--fg-soft);max-width:740px;margin-top:8px;">Hands-on experience supporting laptops, PCs, operating systems, software configuration, and root-cause debugging. Fluent in English and Bengali, bridging technical accuracy with calm, user-friendly communication.</p>
+                    </div>
+                    <span class="btn btn-primary btn-sm">Open Summary Popup ↗</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:32px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Career Timeline</span>
+                        <h2 class="section-title">Work &amp; <span class="highlight">Leadership</span></h2>
+                        <p class="section-subtitle">Click any position to view detailed responsibilities, impact, and key tools in a dedicated popup.</p>
+                    </div>
+                </div>
+                <div class="timeline" id="experienceTimeline"></div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" style="padding-top:24px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Technical Matrix</span>
+                        <h2 class="section-title">Skills &amp; <span class="highlight">Tooling</span></h2>
+                        <p class="section-subtitle">Spanning hardware diagnostics, QA &amp; software testing, Ubuntu/Linux internals, Android/AOSP, and creative media.</p>
+                    </div>
+                    <a href="projects.html" class="btn btn-secondary btn-sm">See Live GitHub Code →</a>
+                </div>
+                <div class="skills-grid" id="skillsMatrix"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">© 2026 Pranto Pream · Red Wine, Black &amp; Off-White Edition</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Experience &amp; Skills</a>
+                <a href="projects.html">GitHub Projects</a>
+                <a href="gallery.html">Photography</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div>
+                    <span class="modal-badge" id="modalBadge">Details</span>
+                    <h2 class="modal-title" id="modalTitle">Details</h2>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close popup">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-foot" id="modalFoot"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js?v=20261210"></script>
+    <script src="js/app.js?v=20261210"></script>
+</body>
+</html>

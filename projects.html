@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All GitHub Repositories — Pranto Pream</title>
+    <meta name="description" content="Live, auto-updating archive of all public GitHub repositories by Pranto Pream (@prantopream420).">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261210">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="codeCanvas" aria-hidden="true"></canvas>
+    <div class="ambient-layer" aria-hidden="true">
+        <div class="ambient-orb ambient-orb--one"></div>
+        <div class="ambient-orb ambient-orb--two"></div>
+    </div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Experience &amp; Skills</a></li>
+                <li><a href="projects.html" class="active">GitHub Projects</a></li>
+                <li><a href="gallery.html">Photography</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" class="nav-pill" data-open-profile>
+                    <span class="status-dot"></span>
+                    Profile Brief
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / <span>GitHub Projects</span></div>
+                <h1>All <span class="highlight">GitHub Repositories</span></h1>
+                <p>Live child page connected directly to the GitHub API for <code>@prantopream420</code>. Every new repository or push appears here automatically — click any repository card for its live README, clone command, and release popup.</p>
+            </div>
+        </header>
+
+        <section class="section" style="padding-top:44px;">
+            <div class="container">
+                <div class="glass-card github-banner">
+                    <div class="github-profile-pill">
+                        <img src="https://avatars.githubusercontent.com/u/123921000?v=4" alt="GitHub Avatar" class="github-avatar" id="ghAvatar">
+                        <div>
+                            <span class="github-live-badge"><span class="status-dot"></span> <span id="ghSyncStatus">Syncing live with GitHub API...</span></span>
+                            <h2 style="font-size:1.35rem;margin-top:4px;">github.com/prantopream420</h2>
+                        </div>
+                    </div>
+                    <div class="github-stats-row">
+                        <div class="gh-mini-stat">
+                            <strong id="ghTotalRepos">—</strong>
+                            <span>Public Repos</span>
+                        </div>
+                        <div class="gh-mini-stat">
+                            <strong id="ghOriginalRepos">—</strong>
+                            <span>Original Builds</span>
+                        </div>
+                        <div class="gh-mini-stat">
+                            <strong id="ghTotalStars">—</strong>
+                            <span>Total Stars</span>
+                        </div>
+                        <button type="button" class="btn btn-secondary btn-sm" id="refreshReposBtn">Refresh Sync ↻</button>
+                        <a href="https://github.com/prantopream420?tab=repositories" target="_blank" rel="noopener" class="btn btn-primary btn-sm">GitHub Profile ↗</a>
+                    </div>
+                </div>
+
+                <div class="glass-card lang-bar-wrap">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+                        <span class="section-badge" style="margin:0;">Repository Language Distribution</span>
+                        <span style="font-family:var(--font-mono);font-size:0.74rem;color:var(--fg-muted);">Auto-calculated from live repos</span>
+                    </div>
+                    <div class="lang-bar" id="langBreakdownBar"></div>
+                    <div class="lang-legend" id="langBreakdownLegend"></div>
+                </div>
+
+                <div class="repo-controls">
+                    <div class="search-box">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        <input type="search" id="repoSearch" placeholder="Search repositories, stacks, or topics (e.g. Ubuntu, Kotlin, Camera2)...">
+                    </div>
+                    <div class="filter-pills" id="repoFilterPills"></div>
+                    <select class="sort-select" id="repoSort" aria-label="Sort repositories">
+                        <option value="updated">Sort: Recently Updated</option>
+                        <option value="stars">Sort: Most Starred</option>
+                        <option value="name">Sort: Name (A–Z)</option>
+                    </select>
+                </div>
+
+                <div class="projects-grid" id="allReposGrid">
+                    <div class="skeleton"></div>
+                    <div class="skeleton"></div>
+                    <div class="skeleton"></div>
+                    <div class="skeleton"></div>
+                    <div class="skeleton"></div>
+                    <div class="skeleton"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">© 2026 Pranto Pream · Red Wine, Black &amp; Off-White Edition</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Experience &amp; Skills</a>
+                <a href="projects.html">GitHub Projects</a>
+                <a href="gallery.html">Photography</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div>
+                    <span class="modal-badge" id="modalBadge">Repository</span>
+                    <h2 class="modal-title" id="modalTitle">Repository</h2>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close popup">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-foot" id="modalFoot"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js?v=20261210"></script>
+    <script src="js/app.js?v=20261210"></script>
+    <script src="js/github.js?v=20261210"></script>
+</body>
+</html>

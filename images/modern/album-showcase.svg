@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0607"/>
+      <stop offset="1" stop-color="#1d0910"/>
+    </linearGradient>
+    <radialGradient id="prismGlow" cx="0.68" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#c42b47" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#080607" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#prismGlow)"/>
+  <!-- Isometric Tech Cube / Hardware Showcase Geometry -->
+  <g transform="translate(555,245)" fill="none" stroke-width="1.8">
+    <polygon points="0,-130 115,-65 115,65 0,130 -115,65 -115,-65" stroke="#f5f0ea" stroke-opacity="0.32"/>
+    <polygon points="0,-88 78,-44 78,44 0,88 -78,44 -78,-44" fill="#8c1d33" fill-opacity="0.22" stroke="#c42b47"/>
+    <line x1="0" y1="-130" x2="0" y2="0" stroke="#f5f0ea" stroke-opacity="0.35"/>
+    <line x1="115" y1="65" x2="0" y2="0" stroke="#f5f0ea" stroke-opacity="0.35"/>
+    <line x1="-115" y1="65" x2="0" y2="0" stroke="#f5f0ea" stroke-opacity="0.35"/>
+    <circle cx="0" cy="0" r="14" fill="#f5f0ea"/>
+    <circle cx="0" cy="-88" r="5" fill="#c42b47"/>
+    <circle cx="78" cy="44" r="5" fill="#c42b47"/>
+    <circle cx="-78" cy="44" r="5" fill="#c42b47"/>
+  </g>
+  <text x="64" y="132" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="13" font-weight="600" letter-spacing="4" fill="#eab2bc">COLLECTION · 03</text>
+  <text x="64" y="210" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#f5f0ea">PROJECT</text>
+  <text x="64" y="262" font-family="Space Grotesk, Segoe UI, sans-serif" font-size="48" font-weight="700" fill="#c42b47">SHOWS</text>
+  <line x1="64" y1="292" x2="210" y2="292" stroke="#f5f0ea" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="64" y="324" font-family="JetBrains Mono, monospace" font-size="13" letter-spacing="2" fill="#d4c7c2">HARDWARE · TECH EXPO · DEMOS</text>
+</svg>

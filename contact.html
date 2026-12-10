@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; Online Presence — Pranto Pream</title>
+    <meta name="description" content="Connect with Pranto Pream via Email, WhatsApp, Phone, LinkedIn, YouTube, and Facebook.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20261210">
+</head>
+<body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <canvas id="codeCanvas" aria-hidden="true"></canvas>
+    <div class="ambient-layer" aria-hidden="true">
+        <div class="ambient-orb ambient-orb--one"></div>
+        <div class="ambient-orb ambient-orb--two"></div>
+    </div>
+    <div class="ambient-grid" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Experience &amp; Skills</a></li>
+                <li><a href="projects.html">GitHub Projects</a></li>
+                <li><a href="gallery.html">Photography</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button type="button" class="nav-pill" data-open-profile>
+                    <span class="status-dot"></span>
+                    Profile Brief
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-hero">
+            <div class="container">
+                <div class="breadcrumb"><a href="index.html">Home</a> / <span>Contact</span></div>
+                <h1>Get <span class="highlight">In Touch</span></h1>
+                <p>Open to IT support, technical support, help desk, junior systems, and QA testing opportunities — as well as tech collaborations and event photography. Click any option for instant details, copy actions, or direct launch.</p>
+            </div>
+        </header>
+
+        <section class="section" style="padding-top:48px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Direct Channels</span>
+                        <h2 class="section-title">Reach Me <span class="highlight">Directly</span></h2>
+                    </div>
+                </div>
+
+                <div class="contact-grid">
+                    <a href="mailto:prantopream@gmail.com" class="glass-card reach-card clickable-card" data-contact-popup data-title="Email" data-value="prantopream@gmail.com" data-href="mailto:prantopream@gmail.com" data-desc="Best for job opportunities, technical consultation, quotations, and formal inquiries." data-reveal style="text-decoration:none;">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="reach-info">
+                            <h3>Email</h3>
+                            <p>prantopream@gmail.com</p>
+                        </div>
+                        <span class="reach-arrow">→</span>
+                    </a>
+
+                    <a href="https://wa.me/8801846562146" target="_blank" rel="noopener" class="glass-card reach-card clickable-card" data-contact-popup data-title="WhatsApp" data-value="+880 1846-562146" data-href="https://wa.me/8801846562146" data-desc="Fastest response for IT troubleshooting, project discussions, and event bookings." data-reveal style="text-decoration:none;">
+                        <div class="card-icon card-icon--light">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+                        </div>
+                        <div class="reach-info">
+                            <h3>WhatsApp</h3>
+                            <p>+880 1846-562146</p>
+                        </div>
+                        <span class="reach-arrow">→</span>
+                    </a>
+
+                    <a href="tel:+8801846562146" class="glass-card reach-card clickable-card" data-contact-popup data-title="Phone Call" data-value="+880 1846-562146" data-href="tel:+8801846562146" data-desc="Direct phone line available in Dhaka, Bangladesh (GMT+6)." data-reveal style="text-decoration:none;">
+                        <div class="card-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div class="reach-info">
+                            <h3>Direct Call</h3>
+                            <p>+880 1846-562146</p>
+                        </div>
+                        <span class="reach-arrow">→</span>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/pranto-pream-55608a239/" target="_blank" rel="noopener" class="glass-card reach-card clickable-card" data-contact-popup data-title="LinkedIn" data-value="https://www.linkedin.com/in/pranto-pream-55608a239/" data-href="https://www.linkedin.com/in/pranto-pream-55608a239/" data-desc="Professional network profile for IT Support, Technical Support, and Junior QA opportunities." data-reveal style="text-decoration:none;">
+                        <div class="card-icon card-icon--light">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </div>
+                        <div class="reach-info">
+                            <h3>LinkedIn</h3>
+                            <p>pranto-pream-55608a239</p>
+                        </div>
+                        <span class="reach-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:16px;">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <div>
+                        <span class="section-badge">Channels &amp; Content</span>
+                        <h2 class="section-title">Online <span class="highlight">Presence</span></h2>
+                        <p class="section-subtitle">Click any card to preview the channel details in a dedicated popup.</p>
+                    </div>
+                </div>
+                <div class="presence-grid" id="presenceGrid"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-copy">© 2026 Pranto Pream · Red Wine, Black &amp; Off-White Edition</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">Experience &amp; Skills</a>
+                <a href="projects.html">GitHub Projects</a>
+                <a href="gallery.html">Photography</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop" id="detailModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-head">
+                <div>
+                    <span class="modal-badge" id="modalBadge">Contact</span>
+                    <h2 class="modal-title" id="modalTitle">Contact</h2>
+                </div>
+                <button type="button" class="modal-close" id="modalClose" aria-label="Close popup">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-foot" id="modalFoot"></div>
+        </div>
+    </div>
+
+    <script src="js/data.js?v=20261210"></script>
+    <script src="js/app.js?v=20261210"></script>
+</body>
+</html>
